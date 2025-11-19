@@ -1,0 +1,212 @@
+[
+    {
+        "id": "restaurant",
+        "title": "Restaurant ordering system",
+        "challenge": "Our restaurant loses €3,000/month from phone order mistakes and missed calls during rush hours. We need customers to order easily while our staff focuses on food quality.",
+        "analysis": [
+            "Identifying pain points in current ordering process",
+            "Analyzing peak hours and call volume patterns",
+            "Reviewing existing tech stack and integration needs",
+            "Assessing staff workflow and training requirements",
+            "✓ Problem mapped: Need digital ordering + smart automation"
+        ],
+        "solutions": {
+            "dev": [
+                "Creating easy online ordering website",
+                "Building simple mobile app for regulars",
+                "Adding your menu with photos & prices",
+                "Connecting to your kitchen printer",
+                "✓ Orders now come in perfectly every time"
+            ],
+            "ai": [
+                "Smart system learns your busiest times",
+                "Automatically adjusts delivery estimates",
+                "Suggests popular items to customers",
+                "Sends reminders to bring back customers",
+                "✓ 40% more orders, zero missed calls"
+            ],
+            "cloud": [
+                "Works perfectly even during dinner rush",
+                "Handles Black Friday-level traffic",
+                "Always backed up, never loses orders",
+                "Updates instantly across all devices",
+                "✓ System never goes down, ever"
+            ]
+        },
+        "results": [
+            "📱 Online ordering is live",
+            "🤖 Smart recommendations increase order value by €8 average",
+            "☁️ System handles 300 simultaneous orders smoothly",
+            "💰 You're making €4,500 MORE per month",
+            "🎯 83% of customers now order online"
+        ]
+    },
+    {
+        "id": "retail",
+        "title": "Retail inventory management",
+        "challenge": "Our store constantly runs out of bestsellers or has too much stock nobody wants. Inventory chaos costs us €5,000/month in lost sales and waste.",
+        "analysis": [
+            "Reviewing current inventory tracking methods",
+            "Analyzing sales patterns and seasonal trends",
+            "Identifying integration points with suppliers",
+            "Calculating current waste and stockout costs",
+            "✓ Problem mapped: Need predictive inventory system"
+        ],
+        "solutions": {
+            "dev": [
+                "Building simple stock tracking system",
+                "Creating supplier ordering platform",
+                "Adding barcode scanner for quick counts",
+                "Making reports you can actually understand",
+                "✓ You always know what you have in stock"
+            ],
+            "ai": [
+                "Predicts what will sell next week",
+                "Warns you before running out",
+                "Suggests smart reorder amounts",
+                "Spots trends before you do",
+                "✓ 90% accurate predictions of what you'll sell"
+            ],
+            "cloud": [
+                "Access from phone, tablet, or computer",
+                "Updates in real-time across all locations",
+                "Automatically backs up every hour",
+                "Connects all your stores together",
+                "✓ Manage everything from anywhere"
+            ]
+        },
+        "results": [
+            "📊 Smart system tracking all inventory",
+            "🎯 AI predicted summer rush, you stocked up early",
+            "💚 No more 'sorry, we're out of that'",
+            "💰 Saved €3,200 on overstock last month",
+            "📈 Sales up 28% with perfect stock levels"
+        ]
+    },
+    {
+        "id": "appointments",
+        "title": "Appointment booking system",
+        "challenge": "We lose 30% of appointment bookings because clients call when we're busy or forget to confirm. That's €8,000 in lost revenue every month!",
+        "analysis": [
+            "Tracking missed calls and no-show patterns",
+            "Analyzing booking workflow and pain points",
+            "Reviewing calendar integration requirements",
+            "Calculating revenue loss from no-shows",
+            "✓ Problem mapped: Need 24/7 booking + smart reminders"
+        ],
+        "solutions": {
+            "dev": [
+                "Creating 24/7 online booking calendar",
+                "Sending automatic confirmation emails",
+                "Adding easy rescheduling for clients",
+                "Building your customer database",
+                "✓ Clients book appointments anytime they want"
+            ],
+            "ai": [
+                "Automatically sends smart reminders",
+                "Predicts and fills last-minute cancellations",
+                "Finds best times to reach each client",
+                "Learns your busy patterns",
+                "✓ No-shows drop from 30% to 5%"
+            ],
+            "cloud": [
+                "Syncs with your phone & Google calendar",
+                "Works on any device, anywhere",
+                "Never double-books, never crashes",
+                "Backs up all client data safely",
+                "✓ Always available, even at 2 AM"
+            ]
+        },
+        "results": [
+            "📅 Smart calendar filling up automatically",
+            "🔔 AI reminders reducing no-shows dramatically",
+            "📱 Clients love booking from their phones",
+            "💰 You're making €9,500 MORE per month",
+            "⭐ Customer satisfaction up 45%"
+        ]
+    },
+    {
+        "id": "data-management",
+        "title": "Data management automation",
+        "challenge": "Our team spends 20 hours/week copying data between systems and creating reports. We're growing but drowning in spreadsheets and manual work.",
+        "analysis": [
+            "Mapping all systems and data flows",
+            "Identifying repetitive manual tasks",
+            "Reviewing current tools and integration options",
+            "Calculating time waste and error rates",
+            "✓ Problem mapped: Need system integration + automation"
+        ],
+        "solutions": {
+            "dev": [
+                "Connecting all your systems together",
+                "Automating your weekly reports",
+                "Creating one dashboard for everything",
+                "Building simple mobile access",
+                "✓ All your data in one place, updated automatically"
+            ],
+            "ai": [
+                "Spots problems before they happen",
+                "Automatically categorizes everything",
+                "Creates summaries you can understand",
+                "Learns what matters to your business",
+                "✓ Your team saves 18 hours every week"
+            ],
+            "cloud": [
+                "Access from home, office, or on the road",
+                "Grows with you, no limits",
+                "Always secure, always fast",
+                "Connects to any tool you use",
+                "✓ Works perfectly with your existing software"
+            ]
+        },
+        "results": [
+            "🔗 All your tools now talk to each other",
+            "🤖 AI handles the boring repetitive stuff",
+            "⚡ Reports that used to take hours now take 2 minutes",
+            "💰 Your team can focus on growing the business",
+            "📊 You make better decisions with real-time data"
+        ]
+    },
+    {
+        "id": "customer-support",
+        "title": "Customer support system",
+        "challenge": "Customer complaints about slow response times are killing our reputation. We answer emails days late and some get lost completely.",
+        "analysis": [
+            "Auditing current support channels and response times",
+            "Categorizing common questions and issues",
+            "Reviewing team capacity and workload",
+            "Analyzing customer satisfaction scores",
+            "✓ Problem mapped: Need smart support system + automation"
+        ],
+        "solutions": {
+            "dev": [
+                "Building smart customer support system",
+                "Creating simple help center for common questions",
+                "Adding live chat to your website",
+                "Making sure nothing falls through cracks",
+                "✓ Every customer gets a response within 2 hours"
+            ],
+            "ai": [
+                "Instantly answers simple questions 24/7",
+                "Knows when to hand off to real person",
+                "Sorts urgent issues to top of queue",
+                "Suggests best answers to your team",
+                "✓ 70% of questions answered immediately"
+            ],
+            "cloud": [
+                "Your team answers from anywhere",
+                "Handles busy days and quiet days",
+                "All conversations backed up & searchable",
+                "Works on every device",
+                "✓ Never misses a customer message"
+            ]
+        },
+        "results": [
+            "💬 Smart chatbot handling simple questions instantly",
+            "👥 Your team focusing on important issues",
+            "⚡ Average response time now 45 minutes",
+            "⭐ Customer satisfaction up from 2.1 to 4.7 stars",
+            "💰 Saving €4,000/month vs hiring more support staff"
+        ]
+    }
+]

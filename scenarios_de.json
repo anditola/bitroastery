@@ -1,0 +1,212 @@
+[
+    {
+        "id": "restaurant",
+        "title": "Restaurant-Bestellsystem",
+        "challenge": "Unser Restaurant verliert €3.000/Monat durch Telefon-Bestellfehler und verpasste Anrufe während der Stoßzeiten. Wir brauchen eine einfache Bestellmöglichkeit für Kunden, damit sich unser Personal auf Qualität konzentrieren kann.",
+        "analysis": [
+            "Schmerzpunkte im aktuellen Bestellprozess identifizieren",
+            "Stoßzeiten und Anrufvolumen-Muster analysieren",
+            "Bestehende Tech-Stack und Integrationsbedarf prüfen",
+            "Personal-Workflow und Schulungsbedarf bewerten",
+            "✓ Problem kartiert: Digitale Bestellung + intelligente Automatisierung nötig"
+        ],
+        "solutions": {
+            "dev": [
+                "Einfache Online-Bestellwebsite erstellen",
+                "Simple Mobile-App für Stammkunden entwickeln",
+                "Ihre Speisekarte mit Fotos & Preisen hinzufügen",
+                "Mit Ihrem Küchendrucker verbinden",
+                "✓ Bestellungen kommen jetzt perfekt an"
+            ],
+            "ai": [
+                "Intelligentes System lernt Ihre Stoßzeiten",
+                "Passt Lieferzeiten automatisch an",
+                "Schlägt beliebte Gerichte vor",
+                "Sendet Erinnerungen an Kunden",
+                "✓ 40% mehr Bestellungen, keine verpassten Anrufe"
+            ],
+            "cloud": [
+                "Funktioniert perfekt auch während Dinner-Rush",
+                "Bewältigt Black-Friday-Niveau Traffic",
+                "Immer gesichert, verliert nie Bestellungen",
+                "Updates sofort auf allen Geräten",
+                "✓ System fällt nie aus, niemals"
+            ]
+        },
+        "results": [
+            "📱 Online-Bestellung ist live",
+            "🤖 Intelligente Empfehlungen steigern Bestellwert um €8 durchschnittlich",
+            "☁️ System bewältigt 300 simultane Bestellungen problemlos",
+            "💰 Sie verdienen €4.500 MEHR pro Monat",
+            "🎯 83% der Kunden bestellen jetzt online"
+        ]
+    },
+    {
+        "id": "retail",
+        "title": "Einzelhandel-Lagerverwaltung",
+        "challenge": "Unserem Geschäft gehen ständig Bestseller aus oder wir haben zu viel Lagerbestand, den niemand will. Lager-Chaos kostet uns €5.000/Monat durch verlorene Verkäufe und Verschwendung.",
+        "analysis": [
+            "Aktuelle Lagerverfolgungsmethoden überprüfen",
+            "Verkaufsmuster und saisonale Trends analysieren",
+            "Integrationspunkte mit Lieferanten identifizieren",
+            "Aktuelle Verschwendungs- und Fehlbestandskosten berechnen",
+            "✓ Problem kartiert: Prädiktives Lagersystem nötig"
+        ],
+        "solutions": {
+            "dev": [
+                "Einfaches Bestandsverfolgungssystem aufbauen",
+                "Lieferanten-Bestellplattform erstellen",
+                "Barcode-Scanner für schnelle Zählungen hinzufügen",
+                "Berichte erstellen, die Sie verstehen",
+                "✓ Sie wissen immer, was Sie auf Lager haben"
+            ],
+            "ai": [
+                "Prognostiziert, was nächste Woche verkauft wird",
+                "Warnt Sie, bevor Bestand ausgeht",
+                "Schlägt intelligente Nachbestellmengen vor",
+                "Erkennt Trends bevor Sie es tun",
+                "✓ 90% genaue Vorhersagen für Verkäufe"
+            ],
+            "cloud": [
+                "Zugriff von Handy, Tablet oder Computer",
+                "Updates in Echtzeit über alle Standorte",
+                "Sichert automatisch jede Stunde",
+                "Verbindet alle Ihre Geschäfte",
+                "✓ Alles von überall verwalten"
+            ]
+        },
+        "results": [
+            "📊 Intelligentes System verfolgt gesamten Bestand",
+            "🎯 KI prognostizierte Sommer-Ansturm, Sie waren vorbereitet",
+            "💚 Kein 'Entschuldigung, das ist ausverkauft' mehr",
+            "💰 €3.200 bei Überbestand letzten Monat gespart",
+            "📈 Verkäufe um 28% mit perfekten Lagerbeständen gestiegen"
+        ]
+    },
+    {
+        "id": "appointments",
+        "title": "Terminbuchungssystem",
+        "challenge": "Wir verlieren 30% der Terminbuchungen, weil Kunden anrufen, wenn wir beschäftigt sind oder vergessen zu bestätigen. Das sind €8.000 verlorener Umsatz jeden Monat!",
+        "analysis": [
+            "Verpasste Anrufe und No-Show-Muster verfolgen",
+            "Buchungs-Workflow und Schmerzpunkte analysieren",
+            "Kalenderintegrations-Anforderungen prüfen",
+            "Umsatzverlust durch No-Shows berechnen",
+            "✓ Problem kartiert: 24/7-Buchung + intelligente Erinnerungen nötig"
+        ],
+        "solutions": {
+            "dev": [
+                "24/7 Online-Buchungskalender erstellen",
+                "Automatische Bestätigungs-E-Mails senden",
+                "Einfache Terminverschiebung für Kunden",
+                "Ihre Kundendatenbank aufbauen",
+                "✓ Kunden buchen Termine wann immer sie wollen"
+            ],
+            "ai": [
+                "Sendet automatisch intelligente Erinnerungen",
+                "Prognostiziert und füllt Last-Minute-Stornierungen",
+                "Findet beste Zeiten, um jeden Kunden zu erreichen",
+                "Lernt Ihre Auslastungsmuster",
+                "✓ No-Shows sinken von 30% auf 5%"
+            ],
+            "cloud": [
+                "Synchronisiert mit Ihrem Handy & Google Kalender",
+                "Funktioniert auf jedem Gerät, überall",
+                "Keine Doppelbuchungen, stürzt nie ab",
+                "Sichert alle Kundendaten sicher",
+                "✓ Immer verfügbar, sogar um 2 Uhr morgens"
+            ]
+        },
+        "results": [
+            "📅 Intelligenter Kalender füllt sich automatisch",
+            "🔔 KI-Erinnerungen reduzieren No-Shows drastisch",
+            "📱 Kunden lieben Buchung vom Handy",
+            "💰 Sie verdienen €9.500 MEHR pro Monat",
+            "⭐ Kundenzufriedenheit um 45% gestiegen"
+        ]
+    },
+    {
+        "id": "data-management",
+        "title": "Datenverwaltungs-Automatisierung",
+        "challenge": "Unser Team verbringt 20 Stunden/Woche damit, Daten zwischen Systemen zu kopieren und Berichte zu erstellen. Wir wachsen, ertrinken aber in Tabellen und manueller Arbeit.",
+        "analysis": [
+            "Alle Systeme und Datenflüsse kartieren",
+            "Repetitive manuelle Aufgaben identifizieren",
+            "Aktuelle Tools und Integrationsoptionen prüfen",
+            "Zeitverschwendung und Fehlerquoten berechnen",
+            "✓ Problem kartiert: Systemintegration + Automatisierung nötig"
+        ],
+        "solutions": {
+            "dev": [
+                "Alle Ihre Systeme miteinander verbinden",
+                "Ihre wöchentlichen Berichte automatisieren",
+                "Ein Dashboard für alles erstellen",
+                "Einfachen mobilen Zugriff aufbauen",
+                "✓ Alle Ihre Daten an einem Ort, automatisch aktualisiert"
+            ],
+            "ai": [
+                "Erkennt Probleme bevor sie passieren",
+                "Kategorisiert automatisch alles",
+                "Erstellt verständliche Zusammenfassungen",
+                "Lernt, was für Ihr Geschäft wichtig ist",
+                "✓ Ihr Team spart 18 Stunden jede Woche"
+            ],
+            "cloud": [
+                "Zugriff von zu Hause, Büro oder unterwegs",
+                "Wächst mit Ihnen, keine Grenzen",
+                "Immer sicher, immer schnell",
+                "Verbindet sich mit jedem Tool, das Sie nutzen",
+                "✓ Funktioniert perfekt mit Ihrer bestehenden Software"
+            ]
+        },
+        "results": [
+            "🔗 Alle Ihre Tools sprechen jetzt miteinander",
+            "🤖 KI übernimmt langweilige repetitive Aufgaben",
+            "⚡ Berichte die Stunden dauerten, jetzt in 2 Minuten",
+            "💰 Ihr Team kann sich auf Geschäftswachstum konzentrieren",
+            "📊 Bessere Entscheidungen mit Echtzeit-Daten"
+        ]
+    },
+    {
+        "id": "customer-support",
+        "title": "Kundensupport-System",
+        "challenge": "Kundenbeschwerden über langsame Antwortzeiten ruinieren unseren Ruf. Wir antworten auf E-Mails tagelang zu spät und einige gehen komplett verloren.",
+        "analysis": [
+            "Aktuelle Support-Kanäle und Antwortzeiten prüfen",
+            "Häufige Fragen und Probleme kategorisieren",
+            "Team-Kapazität und Arbeitsbelastung überprüfen",
+            "Kundenzufriedenheits-Scores analysieren",
+            "✓ Problem kartiert: Intelligentes Support-System + Automatisierung nötig"
+        ],
+        "solutions": {
+            "dev": [
+                "Intelligentes Kundensupport-System aufbauen",
+                "Einfaches Hilfecenter für häufige Fragen erstellen",
+                "Live-Chat zu Ihrer Website hinzufügen",
+                "Sicherstellen, dass nichts durchs Netz fällt",
+                "✓ Jeder Kunde erhält Antwort innerhalb 2 Stunden"
+            ],
+            "ai": [
+                "Beantwortet einfache Fragen sofort 24/7",
+                "Weiß, wann Übergabe an echte Person nötig",
+                "Sortiert dringende Fälle nach oben",
+                "Schlägt beste Antworten für Ihr Team vor",
+                "✓ 70% der Fragen sofort beantwortet"
+            ],
+            "cloud": [
+                "Ihr Team antwortet von überall",
+                "Bewältigt geschäftige und ruhige Tage",
+                "Alle Konversationen gesichert & durchsuchbar",
+                "Funktioniert auf jedem Gerät",
+                "✓ Verpasst nie eine Kundennachricht"
+            ]
+        },
+        "results": [
+            "💬 Intelligenter Chatbot beantwortet einfache Fragen sofort",
+            "👥 Ihr Team konzentriert sich auf wichtige Fälle",
+            "⚡ Durchschnittliche Antwortzeit jetzt 45 Minuten",
+            "⭐ Kundenzufriedenheit gestiegen von 2,1 auf 4,7 Sterne",
+            "💰 €4.000/Monat gespart vs. mehr Support-Personal einstellen"
+        ]
+    }
+]

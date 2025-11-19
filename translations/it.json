@@ -1,0 +1,79 @@
+{
+  "hero": {
+    "tagline": "Trasformiamo <span class=\"highlight\">idee grezze</span> in<br><span class=\"gradient-text\">soluzioni digitali perfette</span>",
+    "subtitle": "Guarda i nostri servizi creare la tua prossima innovazione"
+  },
+  "demo": {
+    "sectionTitle": "La tua sfida incontra il nostro mestiere",
+    "sectionSubtitle": "Non reinventiamo la ruota. Troviamo gli strumenti migliori, li combiniamo intelligentemente e sviluppiamo solo ciò che serve davvero.",
+    "challengeTitle": "La tua sfida PMI:",
+    "demoButton": "🔥 Guarda in azione",
+    "customChallengeButton": "💬 Raccontaci la tua",
+    "analysisTitle": "Fase di analisi",
+    "analysisReady": "Pronto",
+    "analysisAnalyzing": "Analizzando...",
+    "analysisComplete": "Analisi completata",
+    "analysisPlaceholder": "Iniziamo sempre comprendendo la tua sfida...",
+    "serviceDevTitle": "Soluzioni intelligenti",
+    "serviceDevTagline": "I migliori strumenti disponibili + sviluppo personalizzato solo dove necessario",
+    "serviceAiTitle": "Automazione intelligente",
+    "serviceAiTagline": "Tecnologia AI provata, addestrata specificamente per il tuo business",
+    "serviceCloudTitle": "Infrastruttura solida",
+    "serviceCloudTagline": "Piattaforme enterprise configurate per budget PMI",
+    "serviceReady": "Pronto",
+    "serviceWorking": "In lavorazione...",
+    "serviceDone": "Fatto ✓",
+    "successMessage": "Successo!"
+  },
+  "form": {
+    "title": "Raccontaci la tua sfida",
+    "subtitle": "Analizzeremo le tue esigenze e ti risponderemo con soluzioni su misura",
+    "nameLabel": "Il tuo nome *",
+    "emailLabel": "La tua email *",
+    "companyLabel": "Nome azienda",
+    "challengeLabel": "Descrivi la tua sfida *",
+    "cancelButton": "Annulla",
+    "submitButton": "Invia sfida",
+    "successTitle": "Grazie!",
+    "successMessage": "Abbiamo ricevuto la tua sfida e ti risponderemo entro 24 ore.",
+    "closeButton": "Chiudi"
+  },
+  "benefits": {
+    "sectionTitle": "La differenza bitroastery",
+    "smartTitle": "Intelligente, non complesso",
+    "smartText": "Non reinventiamo la ruota. Troviamo ciò che già funziona, lo testiamo per le tue esigenze e sviluppiamo su misura solo quando aggiunge vero valore.",
+    "smbTitle": "Focalizzati sulle PMI",
+    "smbText": "Parliamo la tua lingua. Niente gergo aziendale, niente sovra-ingegnerizzazione. Solo soluzioni adatte al tuo business e budget.",
+    "fastTitle": "Risultati rapidi",
+    "fastText": "Poiché sfruttiamo intelligentemente gli strumenti esistenti, ottieni risultati in settimane, non mesi. Il tuo ROI inizia rapidamente.",
+    "toolsTitle": "I migliori strumenti, perfettamente combinati",
+    "toolsText": "Conosciamo il mercato. Scegliamo la soluzione migliore, connettiamo tutto senza problemi e personalizziamo solo dove conta davvero."
+  },
+  "expertise": {
+    "sectionTitle": "Costruito su fondamenta Enterprise",
+    "sectionSubtitle": "Prezzi adatti alle PMI, qualità e sicurezza di livello enterprise",
+    "solidTitle": "Costruito su basi solide",
+    "solidText": "Vera conoscenza IT enterprise da anni sul campo. Costruiamo su fondamenta comprovate, non esperimenti alla moda. Il tuo business merita soluzioni durature.",
+    "gdprTitle": "GDPR e sicurezza prima di tutto",
+    "gdprText": "Standard europei di protezione dati integrati dal primo giorno. I dati dei tuoi clienti restano al sicuro, la tua azienda resta conforme. Niente scorciatoie, niente sorprese.",
+    "securityTitle": "Sicurezza di cui fidarsi",
+    "securityText": "Non aggiungiamo la sicurezza come ripensamento. Ogni soluzione è progettata con molteplici livelli di protezione. Dormi tranquillo sapendo che il tuo business è al sicuro.",
+    "sustainableTitle": "Sostenibile ed efficiente",
+    "sustainableText": "Tecnologia intelligente che risparmia energia e risorse. Ottimizziamo per prestazioni e pianeta. Bene per i tuoi profitti, meglio per il futuro."
+  },
+  "contact": {
+    "sectionTitle": "Pronto a tostare il tuo prossimo progetto?",
+    "sectionSubtitle": "Creiamo insieme qualcosa di straordinario",
+    "emailTitle": "Inviaci un'email",
+    "emailLink": "hello@bitroastery.com",
+    "callTitle": "Prenota una chiamata",
+    "callLink": "Prenota consulenza di 30 min",
+    "chatTitle": "Chatta con noi",
+    "chatLink": "Inizia una conversazione"
+  },
+  "footer": {
+    "copyright": "© 2025 bitroastery. Tostiamo eccellenza digitale, un progetto alla volta.",
+    "privacy": "Privacy",
+    "imprint": "Note legali"
+  }
+}

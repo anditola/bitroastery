@@ -1,0 +1,79 @@
+{
+  "hero": {
+    "tagline": "Wir rösten <span class=\"highlight\">rohe Ideen</span> zu<br><span class=\"gradient-text\">perfekten digitalen Lösungen</span>",
+    "subtitle": "Erleben Sie, wie unsere Services Ihren nächsten Durchbruch schaffen"
+  },
+  "demo": {
+    "sectionTitle": "Ihre Herausforderung trifft auf unser Handwerk",
+    "sectionSubtitle": "Wir erfinden das Rad nicht neu. Wir finden die besten Tools, kombinieren sie clever und entwickeln nur, was wirklich nötig ist.",
+    "challengeTitle": "Ihre KMU-Herausforderung:",
+    "demoButton": "🔥 Live Demo ansehen",
+    "customChallengeButton": "💬 Erzählen Sie uns von Ihrer eigenen",
+    "analysisTitle": "Analysephase",
+    "analysisReady": "Bereit",
+    "analysisAnalyzing": "Analysiere...",
+    "analysisComplete": "Analyse abgeschlossen",
+    "analysisPlaceholder": "Wir beginnen immer damit, Ihre Herausforderung zu verstehen...",
+    "serviceDevTitle": "Intelligente Lösungen",
+    "serviceDevTagline": "Beste verfügbare Tools + individuelle Entwicklung nur wo nötig",
+    "serviceAiTitle": "Intelligente Automatisierung",
+    "serviceAiTagline": "Bewährte KI-Technologie, speziell für Ihr Unternehmen trainiert",
+    "serviceCloudTitle": "Felsenfeste Infrastruktur",
+    "serviceCloudTagline": "Enterprise-Plattformen konfiguriert für KMU-Budgets",
+    "serviceReady": "Bereit",
+    "serviceWorking": "In Arbeit...",
+    "serviceDone": "Fertig ✓",
+    "successMessage": "Erfolg!"
+  },
+  "form": {
+    "title": "Erzählen Sie uns von Ihrer Herausforderung",
+    "subtitle": "Wir analysieren Ihre Bedürfnisse und melden uns mit maßgeschneiderten Lösungen",
+    "nameLabel": "Ihr Name *",
+    "emailLabel": "Ihre E-Mail *",
+    "companyLabel": "Firmenname",
+    "challengeLabel": "Beschreiben Sie Ihre Herausforderung *",
+    "cancelButton": "Abbrechen",
+    "submitButton": "Herausforderung senden",
+    "successTitle": "Vielen Dank!",
+    "successMessage": "Wir haben Ihre Herausforderung erhalten und melden uns innerhalb von 24 Stunden.",
+    "closeButton": "Schließen"
+  },
+  "benefits": {
+    "sectionTitle": "Der bitroastery Unterschied",
+    "smartTitle": "Intelligent, nicht komplex",
+    "smartText": "Wir erfinden das Rad nicht neu. Wir finden, was bereits funktioniert, testen es für Ihre Bedürfnisse und entwickeln nur individuell, wenn es wirklich Mehrwert schafft.",
+    "smbTitle": "KMU-fokussiert",
+    "smbText": "Wir sprechen Ihre Sprache. Kein Konzern-Jargon, keine Überentwicklung. Nur Lösungen, die zu Ihrem Unternehmen und Budget passen.",
+    "fastTitle": "Schnelle Ergebnisse",
+    "fastText": "Weil wir bestehende Tools intelligent nutzen, erhalten Sie Ergebnisse in Wochen, nicht Monaten. Ihr ROI startet schnell.",
+    "toolsTitle": "Beste Tools, perfekt kombiniert",
+    "toolsText": "Wir kennen den Markt. Wir wählen die beste Lösung, verbinden alles nahtlos und passen nur an, wo es wirklich wichtig ist."
+  },
+  "expertise": {
+    "sectionTitle": "Auf Enterprise-Fundament gebaut",
+    "sectionSubtitle": "KMU-freundliche Preise, Enterprise-Qualität und -Sicherheit",
+    "solidTitle": "Auf solidem Fundament",
+    "solidText": "Echtes Enterprise-IT-Wissen aus jahrelanger Erfahrung. Wir bauen auf bewährten Fundamenten, nicht auf trendigen Experimenten. Ihr Unternehmen verdient Lösungen, die Bestand haben.",
+    "gdprTitle": "DSGVO & Sicherheit zuerst",
+    "gdprText": "Europäische Datenschutzstandards von Anfang an integriert. Die Daten Ihrer Kunden bleiben sicher, Ihr Unternehmen bleibt konform. Keine Abkürzungen, keine Überraschungen.",
+    "securityTitle": "Sicherheit, der Sie vertrauen können",
+    "securityText": "Wir fügen Sicherheit nicht nachträglich hinzu. Jede Lösung ist mit mehreren Schutzebenen konzipiert. Schlafen Sie ruhig, Ihr Unternehmen ist sicher.",
+    "sustainableTitle": "Nachhaltig & Effizient",
+    "sustainableText": "Intelligente Technologie, die Energie und Ressourcen spart. Wir optimieren für Leistung und Planeten. Gut für Ihre Bilanz, besser für die Zukunft."
+  },
+  "contact": {
+    "sectionTitle": "Bereit, Ihr nächstes Projekt zu rösten?",
+    "sectionSubtitle": "Lassen Sie uns gemeinsam etwas Außergewöhnliches schaffen",
+    "emailTitle": "E-Mail",
+    "emailLink": "hello@bitroastery.com",
+    "callTitle": "Termin buchen",
+    "callLink": "30-Min Beratung vereinbaren",
+    "chatTitle": "Mit uns chatten",
+    "chatLink": "Gespräch beginnen"
+  },
+  "footer": {
+    "copyright": "© 2025 bitroastery. Digitale Exzellenz rösten, ein Projekt nach dem anderen.",
+    "privacy": "Datenschutz",
+    "imprint": "Impressum"
+  }
+}

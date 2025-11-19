@@ -1,0 +1,212 @@
+[
+    {
+        "id": "restaurant",
+        "title": "Sistema di ordinazione ristorante",
+        "challenge": "Il nostro ristorante perde €3.000/mese a causa di errori negli ordini telefonici e chiamate perse durante le ore di punta. Abbiamo bisogno che i clienti ordinino facilmente mentre il personale si concentra sulla qualità del cibo.",
+        "analysis": [
+            "Identificare punti critici nel processo di ordinazione attuale",
+            "Analizzare ore di punta e schemi di volume chiamate",
+            "Rivedere stack tecnologico esistente e necessità di integrazione",
+            "Valutare workflow del personale e requisiti di formazione",
+            "✓ Problema mappato: Necessità ordinazione digitale + automazione intelligente"
+        ],
+        "solutions": {
+            "dev": [
+                "Creare sito web ordinazione online facile",
+                "Sviluppare app mobile semplice per clienti abituali",
+                "Aggiungere menu con foto e prezzi",
+                "Collegare alla stampante cucina",
+                "✓ Gli ordini arrivano ora perfettamente ogni volta"
+            ],
+            "ai": [
+                "Sistema intelligente impara ore di punta",
+                "Regola automaticamente stime di consegna",
+                "Suggerisce piatti popolari ai clienti",
+                "Invia promemoria per riportare clienti",
+                "✓ 40% più ordini, zero chiamate perse"
+            ],
+            "cloud": [
+                "Funziona perfettamente anche durante il picco cena",
+                "Gestisce traffico livello Black Friday",
+                "Sempre backup, non perde mai ordini",
+                "Aggiorna istantaneamente su tutti i dispositivi",
+                "✓ Sistema non va mai giù, mai"
+            ]
+        },
+        "results": [
+            "📱 Ordinazione online è attiva",
+            "🤖 Raccomandazioni intelligenti aumentano valore ordine di €8 in media",
+            "☁️ Sistema gestisce 300 ordini simultanei senza problemi",
+            "💰 Guadagni €4.500 IN PIÙ al mese",
+            "🎯 83% dei clienti ora ordina online"
+        ]
+    },
+    {
+        "id": "retail",
+        "title": "Gestione inventario retail",
+        "challenge": "Il nostro negozio finisce costantemente i best seller o ha troppo stock che nessuno vuole. Il caos inventario ci costa €5.000/mese in vendite perse e sprechi.",
+        "analysis": [
+            "Rivedere metodi attuali di tracciamento inventario",
+            "Analizzare schemi di vendita e tendenze stagionali",
+            "Identificare punti di integrazione con fornitori",
+            "Calcolare attuali costi di spreco e mancanza stock",
+            "✓ Problema mappato: Necessità sistema inventario predittivo"
+        ],
+        "solutions": {
+            "dev": [
+                "Costruire sistema tracciamento stock semplice",
+                "Creare piattaforma ordinazione fornitori",
+                "Aggiungere scanner barcode per conteggi rapidi",
+                "Creare report comprensibili",
+                "✓ Sai sempre cosa hai in magazzino"
+            ],
+            "ai": [
+                "Prevede cosa venderai la prossima settimana",
+                "Ti avvisa prima di finire stock",
+                "Suggerisce quantità riordino intelligenti",
+                "Individua tendenze prima di te",
+                "✓ Previsioni accurate al 90% su vendite"
+            ],
+            "cloud": [
+                "Accesso da telefono, tablet o computer",
+                "Aggiornamenti in tempo reale su tutte le sedi",
+                "Backup automatico ogni ora",
+                "Collega tutti i tuoi negozi",
+                "✓ Gestisci tutto da ovunque"
+            ]
+        },
+        "results": [
+            "📊 Sistema intelligente traccia tutto l'inventario",
+            "🎯 AI ha previsto rush estivo, eri preparato",
+            "💚 Niente più 'spiacente, è esaurito'",
+            "💰 Risparmiati €3.200 su eccesso stock mese scorso",
+            "📈 Vendite aumentate del 28% con livelli stock perfetti"
+        ]
+    },
+    {
+        "id": "appointments",
+        "title": "Sistema prenotazione appuntamenti",
+        "challenge": "Perdiamo il 30% delle prenotazioni perché i clienti chiamano quando siamo occupati o dimenticano di confermare. Sono €8.000 di fatturato perso ogni mese!",
+        "analysis": [
+            "Tracciare chiamate perse e schemi di mancata presentazione",
+            "Analizzare workflow prenotazione e punti critici",
+            "Rivedere requisiti integrazione calendario",
+            "Calcolare perdita fatturato da mancate presentazioni",
+            "✓ Problema mappato: Necessità prenotazione 24/7 + promemoria intelligenti"
+        ],
+        "solutions": {
+            "dev": [
+                "Creare calendario prenotazione online 24/7",
+                "Inviare email conferma automatiche",
+                "Aggiungere riprogrammazione facile per clienti",
+                "Costruire database clienti",
+                "✓ I clienti prenotano appuntamenti quando vogliono"
+            ],
+            "ai": [
+                "Invia automaticamente promemoria intelligenti",
+                "Prevede e riempie cancellazioni last-minute",
+                "Trova orari migliori per raggiungere ogni cliente",
+                "Impara i tuoi schemi di occupazione",
+                "✓ Mancate presentazioni scendono dal 30% al 5%"
+            ],
+            "cloud": [
+                "Sincronizza con telefono e calendario Google",
+                "Funziona su qualsiasi dispositivo, ovunque",
+                "Mai doppie prenotazioni, mai crash",
+                "Backup sicuro di tutti i dati clienti",
+                "✓ Sempre disponibile, anche alle 2 di notte"
+            ]
+        },
+        "results": [
+            "📅 Calendario intelligente si riempie automaticamente",
+            "🔔 Promemoria AI riducono mancate presentazioni drasticamente",
+            "📱 I clienti amano prenotare dal telefono",
+            "💰 Guadagni €9.500 IN PIÙ al mese",
+            "⭐ Soddisfazione cliente aumentata del 45%"
+        ]
+    },
+    {
+        "id": "data-management",
+        "title": "Automazione gestione dati",
+        "challenge": "Il nostro team passa 20 ore/settimana a copiare dati tra sistemi e creare report. Stiamo crescendo ma annegando in fogli di calcolo e lavoro manuale.",
+        "analysis": [
+            "Mappare tutti i sistemi e flussi dati",
+            "Identificare compiti manuali ripetitivi",
+            "Rivedere strumenti attuali e opzioni integrazione",
+            "Calcolare spreco tempo e tassi di errore",
+            "✓ Problema mappato: Necessità integrazione sistemi + automazione"
+        ],
+        "solutions": {
+            "dev": [
+                "Collegare tutti i tuoi sistemi insieme",
+                "Automatizzare i tuoi report settimanali",
+                "Creare una dashboard per tutto",
+                "Costruire accesso mobile semplice",
+                "✓ Tutti i tuoi dati in un posto, aggiornati automaticamente"
+            ],
+            "ai": [
+                "Individua problemi prima che accadano",
+                "Categorizza automaticamente tutto",
+                "Crea riassunti comprensibili",
+                "Impara cosa conta per il tuo business",
+                "✓ Il tuo team risparmia 18 ore ogni settimana"
+            ],
+            "cloud": [
+                "Accesso da casa, ufficio o in viaggio",
+                "Cresce con te, nessun limite",
+                "Sempre sicuro, sempre veloce",
+                "Si collega a qualsiasi strumento usi",
+                "✓ Funziona perfettamente con software esistente"
+            ]
+        },
+        "results": [
+            "🔗 Tutti i tuoi strumenti ora parlano tra loro",
+            "🤖 AI gestisce cose ripetitive noiose",
+            "⚡ Report che richiedevano ore ora in 2 minuti",
+            "💰 Il tuo team può concentrarsi sulla crescita business",
+            "📊 Decisioni migliori con dati in tempo reale"
+        ]
+    },
+    {
+        "id": "customer-support",
+        "title": "Sistema supporto clienti",
+        "challenge": "Lamentele clienti su tempi di risposta lenti stanno rovinando la nostra reputazione. Rispondiamo alle email giorni in ritardo e alcune si perdono completamente.",
+        "analysis": [
+            "Verificare canali supporto attuali e tempi di risposta",
+            "Categorizzare domande e problemi comuni",
+            "Rivedere capacità team e carico lavoro",
+            "Analizzare punteggi soddisfazione cliente",
+            "✓ Problema mappato: Necessità sistema supporto intelligente + automazione"
+        ],
+        "solutions": {
+            "dev": [
+                "Costruire sistema supporto clienti intelligente",
+                "Creare help center semplice per domande comuni",
+                "Aggiungere live chat al sito web",
+                "Assicurare che nulla passi inosservato",
+                "✓ Ogni cliente riceve risposta entro 2 ore"
+            ],
+            "ai": [
+                "Risponde istantaneamente a domande semplici 24/7",
+                "Sa quando passare a persona reale",
+                "Ordina casi urgenti in cima alla coda",
+                "Suggerisce risposte migliori al tuo team",
+                "✓ 70% delle domande risposte immediatamente"
+            ],
+            "cloud": [
+                "Il tuo team risponde da ovunque",
+                "Gestisce giorni pieni e giorni calmi",
+                "Tutte conversazioni backup e ricercabili",
+                "Funziona su ogni dispositivo",
+                "✓ Non perde mai messaggio cliente"
+            ]
+        },
+        "results": [
+            "💬 Chatbot intelligente gestisce domande semplici istantaneamente",
+            "👥 Il tuo team si concentra su casi importanti",
+            "⚡ Tempo risposta medio ora 45 minuti",
+            "⭐ Soddisfazione cliente salita da 2,1 a 4,7 stelle",
+            "💰 Risparmiati €4.000/mese vs assumere più personale supporto"
+        ]
+    }
+]

@@ -1,0 +1,212 @@
+[
+    {
+        "id": "restaurant",
+        "title": "Système de commande restaurant",
+        "challenge": "Notre restaurant perd 3 000€/mois à cause d'erreurs de commande téléphonique et d'appels manqués pendant les heures de pointe. Nous avons besoin que les clients commandent facilement pendant que notre personnel se concentre sur la qualité.",
+        "analysis": [
+            "Identifier les points douloureux dans le processus de commande actuel",
+            "Analyser les heures de pointe et les schémas de volume d'appels",
+            "Examiner la pile technologique existante et les besoins d'intégration",
+            "Évaluer le flux de travail du personnel et les besoins de formation",
+            "✓ Problème cartographié : Besoin commande numérique + automatisation intelligente"
+        ],
+        "solutions": {
+            "dev": [
+                "Créer un site web de commande en ligne facile",
+                "Développer une app mobile simple pour habitués",
+                "Ajouter votre menu avec photos et prix",
+                "Connecter à votre imprimante cuisine",
+                "✓ Les commandes arrivent parfaitement à chaque fois"
+            ],
+            "ai": [
+                "Système intelligent apprend vos heures de pointe",
+                "Ajuste automatiquement estimations de livraison",
+                "Suggère plats populaires aux clients",
+                "Envoie rappels pour ramener clients",
+                "✓ 40% plus de commandes, zéro appel manqué"
+            ],
+            "cloud": [
+                "Fonctionne parfaitement même pendant le rush dîner",
+                "Gère le trafic niveau Black Friday",
+                "Toujours sauvegardé, ne perd jamais commandes",
+                "Mises à jour instantanées sur tous appareils",
+                "✓ Système ne tombe jamais en panne, jamais"
+            ]
+        },
+        "results": [
+            "📱 Commande en ligne est live",
+            "🤖 Recommandations intelligentes augmentent valeur commande de 8€ en moyenne",
+            "☁️ Système gère 300 commandes simultanées sans problème",
+            "💰 Vous gagnez 4 500€ EN PLUS par mois",
+            "🎯 83% des clients commandent maintenant en ligne"
+        ]
+    },
+    {
+        "id": "retail",
+        "title": "Gestion stock retail",
+        "challenge": "Notre magasin manque constamment de best-sellers ou a trop de stock que personne ne veut. Le chaos inventaire nous coûte 5 000€/mois en ventes perdues et gaspillage.",
+        "analysis": [
+            "Examiner les méthodes actuelles de suivi d'inventaire",
+            "Analyser les schémas de ventes et tendances saisonnières",
+            "Identifier les points d'intégration avec fournisseurs",
+            "Calculer les coûts actuels de gaspillage et ruptures",
+            "✓ Problème cartographié : Besoin système inventaire prédictif"
+        ],
+        "solutions": {
+            "dev": [
+                "Construire système suivi stock simple",
+                "Créer plateforme commande fournisseurs",
+                "Ajouter scanner code-barres pour comptages rapides",
+                "Créer rapports compréhensibles",
+                "✓ Vous savez toujours ce que vous avez en stock"
+            ],
+            "ai": [
+                "Prédit ce qui se vendra la semaine prochaine",
+                "Vous avertit avant rupture de stock",
+                "Suggère quantités de réapprovisionnement intelligentes",
+                "Repère tendances avant vous",
+                "✓ Prédictions précises à 90% des ventes"
+            ],
+            "cloud": [
+                "Accès depuis téléphone, tablette ou ordinateur",
+                "Mises à jour en temps réel sur tous sites",
+                "Sauvegarde automatique chaque heure",
+                "Connecte tous vos magasins",
+                "✓ Gérez tout de n'importe où"
+            ]
+        },
+        "results": [
+            "📊 Système intelligent suit tout l'inventaire",
+            "🎯 IA a prédit rush d'été, vous étiez préparé",
+            "💚 Plus de 'désolé, c'est en rupture'",
+            "💰 Économisé 3 200€ sur surstock le mois dernier",
+            "📈 Ventes augmentées de 28% avec niveaux stock parfaits"
+        ]
+    },
+    {
+        "id": "appointments",
+        "title": "Système réservation rendez-vous",
+        "challenge": "Nous perdons 30% des réservations parce que les clients appellent quand nous sommes occupés ou oublient de confirmer. C'est 8 000€ de revenu perdu chaque mois!",
+        "analysis": [
+            "Suivre les appels manqués et schémas d'absences",
+            "Analyser le flux de réservation et points douloureux",
+            "Examiner les besoins d'intégration calendrier",
+            "Calculer perte de revenu des absences",
+            "✓ Problème cartographié : Besoin réservation 24/7 + rappels intelligents"
+        ],
+        "solutions": {
+            "dev": [
+                "Créer calendrier réservation en ligne 24/7",
+                "Envoyer emails de confirmation automatiques",
+                "Ajouter reprogrammation facile pour clients",
+                "Construire base de données clients",
+                "✓ Les clients réservent quand ils veulent"
+            ],
+            "ai": [
+                "Envoie automatiquement rappels intelligents",
+                "Prédit et remplit annulations dernière minute",
+                "Trouve meilleurs moments pour joindre chaque client",
+                "Apprend vos schémas d'occupation",
+                "✓ Absences chutent de 30% à 5%"
+            ],
+            "cloud": [
+                "Synchronise avec téléphone et calendrier Google",
+                "Fonctionne sur tout appareil, partout",
+                "Jamais de doubles réservations, ne plante jamais",
+                "Sauvegarde sécurisée de toutes données clients",
+                "✓ Toujours disponible, même à 2h du matin"
+            ]
+        },
+        "results": [
+            "📅 Calendrier intelligent se remplit automatiquement",
+            "🔔 Rappels IA réduisent absences drastiquement",
+            "📱 Les clients adorent réserver depuis téléphone",
+            "💰 Vous gagnez 9 500€ EN PLUS par mois",
+            "⭐ Satisfaction client augmentée de 45%"
+        ]
+    },
+    {
+        "id": "data-management",
+        "title": "Automatisation gestion données",
+        "challenge": "Notre équipe passe 20 heures/semaine à copier des données entre systèmes et créer des rapports. Nous croissons mais nous noyons dans tableurs et travail manuel.",
+        "analysis": [
+            "Cartographier tous les systèmes et flux de données",
+            "Identifier les tâches manuelles répétitives",
+            "Examiner outils actuels et options d'intégration",
+            "Calculer perte de temps et taux d'erreurs",
+            "✓ Problème cartographié : Besoin intégration systèmes + automatisation"
+        ],
+        "solutions": {
+            "dev": [
+                "Connecter tous vos systèmes ensemble",
+                "Automatiser vos rapports hebdomadaires",
+                "Créer un tableau de bord pour tout",
+                "Construire accès mobile simple",
+                "✓ Toutes vos données en un endroit, mises à jour automatiquement"
+            ],
+            "ai": [
+                "Repère problèmes avant qu'ils arrivent",
+                "Catégorise automatiquement tout",
+                "Crée résumés compréhensibles",
+                "Apprend ce qui compte pour votre business",
+                "✓ Votre équipe économise 18 heures chaque semaine"
+            ],
+            "cloud": [
+                "Accès depuis maison, bureau ou en déplacement",
+                "Évolue avec vous, sans limites",
+                "Toujours sécurisé, toujours rapide",
+                "Se connecte à tout outil que vous utilisez",
+                "✓ Fonctionne parfaitement avec logiciels existants"
+            ]
+        },
+        "results": [
+            "🔗 Tous vos outils parlent maintenant entre eux",
+            "🤖 IA gère les trucs répétitifs ennuyeux",
+            "⚡ Rapports qui prenaient des heures maintenant en 2 minutes",
+            "💰 Votre équipe peut se concentrer sur croissance business",
+            "📊 Meilleures décisions avec données temps réel"
+        ]
+    },
+    {
+        "id": "customer-support",
+        "title": "Système support client",
+        "challenge": "Les plaintes clients sur temps de réponse lents ruinent notre réputation. Nous répondons aux emails des jours en retard et certains sont complètement perdus.",
+        "analysis": [
+            "Auditer canaux support actuels et temps de réponse",
+            "Catégoriser questions et problèmes courants",
+            "Examiner capacité équipe et charge de travail",
+            "Analyser scores satisfaction client",
+            "✓ Problème cartographié : Besoin système support intelligent + automatisation"
+        ],
+        "solutions": {
+            "dev": [
+                "Construire système support client intelligent",
+                "Créer centre d'aide simple pour questions courantes",
+                "Ajouter chat en direct au site web",
+                "S'assurer que rien ne passe à travers",
+                "✓ Chaque client reçoit réponse sous 2 heures"
+            ],
+            "ai": [
+                "Répond instantanément aux questions simples 24/7",
+                "Sait quand passer à personne réelle",
+                "Trie cas urgents en haut de file",
+                "Suggère meilleures réponses à votre équipe",
+                "✓ 70% des questions répondues immédiatement"
+            ],
+            "cloud": [
+                "Votre équipe répond de partout",
+                "Gère jours chargés et jours calmes",
+                "Toutes conversations sauvegardées et consultables",
+                "Fonctionne sur tout appareil",
+                "✓ Ne manque jamais message client"
+            ]
+        },
+        "results": [
+            "💬 Chatbot intelligent gère questions simples instantanément",
+            "👥 Votre équipe se concentre sur cas importants",
+            "⚡ Temps réponse moyen maintenant 45 minutes",
+            "⭐ Satisfaction client montée de 2,1 à 4,7 étoiles",
+            "💰 Économisé 4 000€/mois vs embaucher plus de personnel support"
+        ]
+    }
+]

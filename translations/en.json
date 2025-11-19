@@ -1,0 +1,79 @@
+{
+  "hero": {
+    "tagline": "We roast <span class=\"highlight\">raw ideas</span> into<br><span class=\"gradient-text\">perfect digital solutions</span>",
+    "subtitle": "Watch our services brew your next breakthrough"
+  },
+  "demo": {
+    "sectionTitle": "Your Challenge Meets Our Craft",
+    "sectionSubtitle": "We don't reinvent the wheel. We find the best tools, combine them smartly, and build only what you truly need.",
+    "challengeTitle": "Your SMB Challenge:",
+    "demoButton": "🔥 See Us In Action",
+    "customChallengeButton": "💬 Tell us about your own",
+    "analysisTitle": "Analysis Phase",
+    "analysisReady": "Ready",
+    "analysisAnalyzing": "Analyzing...",
+    "analysisComplete": "Analysis Complete",
+    "analysisPlaceholder": "We always start by understanding your challenge first...",
+    "serviceDevTitle": "Smart Solutions",
+    "serviceDevTagline": "Best existing tools + custom development only where needed",
+    "serviceAiTitle": "Smart Automation",
+    "serviceAiTagline": "Proven AI tech, trained specifically for your business",
+    "serviceCloudTitle": "Rock-Solid Infrastructure",
+    "serviceCloudTagline": "Enterprise-grade platforms configured for SMB budgets",
+    "serviceReady": "Ready",
+    "serviceWorking": "Working...",
+    "serviceDone": "Done ✓",
+    "successMessage": "Success!"
+  },
+  "form": {
+    "title": "Tell us about your challenge",
+    "subtitle": "We'll analyze your needs and get back to you with tailored solutions",
+    "nameLabel": "Your Name *",
+    "emailLabel": "Your Email *",
+    "companyLabel": "Company Name",
+    "challengeLabel": "Describe Your Challenge *",
+    "cancelButton": "Cancel",
+    "submitButton": "Send Challenge",
+    "successTitle": "Thank you!",
+    "successMessage": "We've received your challenge and will get back to you within 24 hours.",
+    "closeButton": "Close"
+  },
+  "benefits": {
+    "sectionTitle": "The bitroastery Difference",
+    "smartTitle": "Smart, Not Complex",
+    "smartText": "We don't reinvent the wheel. We find what already works, test it for your needs, and only build custom when it truly adds value.",
+    "smbTitle": "SMB-Focused",
+    "smbText": "We speak your language. No corporate jargon, no over-engineering. Just solutions that fit your business and budget.",
+    "fastTitle": "Fast Results",
+    "fastText": "Because we leverage existing tools smartly, you get results in weeks, not months. Your ROI starts quickly.",
+    "toolsTitle": "Best Tools, Perfectly Combined",
+    "toolsText": "We know what's out there. We choose the best fit, connect everything seamlessly, and customize only where it matters."
+  },
+  "expertise": {
+    "sectionTitle": "Built on Enterprise-Grade Foundations",
+    "sectionSubtitle": "SMB-friendly pricing, enterprise-level quality and security",
+    "solidTitle": "Built on Solid Ground",
+    "solidText": "Real enterprise IT knowledge from years in the field. We build on proven foundations, not trendy experiments. Your business deserves solutions that last.",
+    "gdprTitle": "GDPR & Security First",
+    "gdprText": "European data protection standards built in from day one. Your customers' data stays safe, your business stays compliant. No shortcuts, no surprises.",
+    "securityTitle": "Security You Can Trust",
+    "securityText": "We don't just add security as an afterthought. Every solution is designed with multiple layers of protection. Sleep well knowing your business is safe.",
+    "sustainableTitle": "Sustainable & Efficient",
+    "sustainableText": "Smart technology that saves energy and resources. We optimize for performance and planet. Good for your bottom line, better for the future."
+  },
+  "contact": {
+    "sectionTitle": "Ready to Roast Your Next Project?",
+    "sectionSubtitle": "Let's brew something extraordinary together",
+    "emailTitle": "Email Us",
+    "emailLink": "hello@bitroastery.com",
+    "callTitle": "Book a Call",
+    "callLink": "Schedule 30-min consultation",
+    "chatTitle": "Chat With Us",
+    "chatLink": "Start a conversation"
+  },
+  "footer": {
+    "copyright": "© 2025 bitroastery. Brewing digital excellence, one project at a time.",
+    "privacy": "Privacy",
+    "imprint": "Imprint"
+  }
+}

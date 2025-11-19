@@ -1,0 +1,79 @@
+{
+  "hero": {
+    "tagline": "Nous torréfions <span class=\"highlight\">des idées brutes</span> en<br><span class=\"gradient-text\">solutions digitales parfaites</span>",
+    "subtitle": "Regardez nos services créer votre prochaine percée"
+  },
+  "demo": {
+    "sectionTitle": "Votre défi rencontre notre savoir-faire",
+    "sectionSubtitle": "Nous ne réinventons pas la roue. Nous trouvons les meilleurs outils, les combinons intelligemment et développons uniquement ce qui est vraiment nécessaire.",
+    "challengeTitle": "Votre défi PME:",
+    "demoButton": "🔥 Voir en action",
+    "customChallengeButton": "💬 Parlez-nous du vôtre",
+    "analysisTitle": "Phase d'analyse",
+    "analysisReady": "Prêt",
+    "analysisAnalyzing": "Analyse en cours...",
+    "analysisComplete": "Analyse terminée",
+    "analysisPlaceholder": "Nous commençons toujours par comprendre votre défi...",
+    "serviceDevTitle": "Solutions intelligentes",
+    "serviceDevTagline": "Meilleurs outils disponibles + développement sur mesure uniquement si nécessaire",
+    "serviceAiTitle": "Automatisation intelligente",
+    "serviceAiTagline": "Technologie IA éprouvée, formée spécifiquement pour votre entreprise",
+    "serviceCloudTitle": "Infrastructure ultra-solide",
+    "serviceCloudTagline": "Plateformes enterprise configurées pour budgets PME",
+    "serviceReady": "Prêt",
+    "serviceWorking": "En cours...",
+    "serviceDone": "Terminé ✓",
+    "successMessage": "Succès!"
+  },
+  "form": {
+    "title": "Parlez-nous de votre défi",
+    "subtitle": "Nous analyserons vos besoins et reviendrons vers vous avec des solutions sur mesure",
+    "nameLabel": "Votre nom *",
+    "emailLabel": "Votre email *",
+    "companyLabel": "Nom de l'entreprise",
+    "challengeLabel": "Décrivez votre défi *",
+    "cancelButton": "Annuler",
+    "submitButton": "Envoyer le défi",
+    "successTitle": "Merci!",
+    "successMessage": "Nous avons reçu votre défi et vous répondrons dans les 24 heures.",
+    "closeButton": "Fermer"
+  },
+  "benefits": {
+    "sectionTitle": "La différence bitroastery",
+    "smartTitle": "Intelligent, pas complexe",
+    "smartText": "Nous ne réinventons pas la roue. Nous trouvons ce qui fonctionne déjà, le testons pour vos besoins et développons sur mesure uniquement quand cela apporte une vraie valeur.",
+    "smbTitle": "Axé sur les PME",
+    "smbText": "Nous parlons votre langue. Pas de jargon corporate, pas de sur-ingénierie. Juste des solutions adaptées à votre entreprise et votre budget.",
+    "fastTitle": "Résultats rapides",
+    "fastText": "Parce que nous exploitons intelligemment les outils existants, vous obtenez des résultats en semaines, pas en mois. Votre ROI démarre rapidement.",
+    "toolsTitle": "Meilleurs outils, parfaitement combinés",
+    "toolsText": "Nous connaissons le marché. Nous choisissons la meilleure solution, connectons tout de manière transparente et personnalisons uniquement là où c'est important."
+  },
+  "expertise": {
+    "sectionTitle": "Construit sur des fondations Enterprise",
+    "sectionSubtitle": "Prix adaptés aux PME, qualité et sécurité de niveau entreprise",
+    "solidTitle": "Construit sur du solide",
+    "solidText": "Véritable connaissance IT enterprise issue d'années sur le terrain. Nous construisons sur des fondations éprouvées, pas des expérimentations à la mode. Votre entreprise mérite des solutions durables.",
+    "gdprTitle": "RGPD et sécurité d'abord",
+    "gdprText": "Standards européens de protection des données intégrés dès le premier jour. Les données de vos clients restent sécurisées, votre entreprise reste conforme. Pas de raccourcis, pas de surprises.",
+    "securityTitle": "Sécurité de confiance",
+    "securityText": "Nous n'ajoutons pas la sécurité après coup. Chaque solution est conçue avec plusieurs niveaux de protection. Dormez tranquille en sachant que votre entreprise est sécurisée.",
+    "sustainableTitle": "Durable et efficace",
+    "sustainableText": "Technologie intelligente qui économise énergie et ressources. Nous optimisons pour la performance et la planète. Bon pour vos résultats, meilleur pour l'avenir."
+  },
+  "contact": {
+    "sectionTitle": "Prêt à torréfier votre prochain projet?",
+    "sectionSubtitle": "Créons ensemble quelque chose d'extraordinaire",
+    "emailTitle": "Nous écrire",
+    "emailLink": "hello@bitroastery.com",
+    "callTitle": "Réserver un appel",
+    "callLink": "Planifier consultation de 30 min",
+    "chatTitle": "Discuter avec nous",
+    "chatLink": "Démarrer une conversation"
+  },
+  "footer": {
+    "copyright": "© 2025 bitroastery. Torréfier l'excellence digitale, un projet à la fois.",
+    "privacy": "Confidentialité",
+    "imprint": "Mentions légales"
+  }
+}

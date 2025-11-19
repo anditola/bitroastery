@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bitroastery - Brewing Digital Solutions</title>
+    <link rel="stylesheet" href="bitroastery.css">
+</head>
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button class="language-toggle" onclick="toggleLanguage()" id="language-toggle" aria-label="Switch language">
+            <span id="language-code">EN</span>
+        </button>
+    </div>
+
+    <!-- Theme Switcher -->
+    <div class="theme-switcher">
+        <button class="theme-toggle" onclick="toggleTheme()" id="theme-toggle" aria-label="Toggle theme">
+            <span id="theme-icon">🌙</span>
+        </button>
+    </div>
+
+    <div class="container">
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="logo">
+                <span class="bit">bit</span><span class="roastery">roastery</span>
+            </div>
+            <h1 class="tagline" data-i18n="hero.tagline">We roast <span class="highlight">raw ideas</span> into<br><span class="gradient-text">perfect digital solutions</span></h1>
+            <p class="subtitle" data-i18n="hero.subtitle">Watch our services brew your next breakthrough</p>
+        </header>
+
+        <!-- Live Demo Section -->
+        <section class="demo-section" id="demo">
+            <h2 class="section-title scroll-reveal-scale">
+                <span data-i18n="demo.sectionTitle">Your Challenge Meets Our Craft</span>
+            </h2>
+            <p class="section-subtitle scroll-reveal" data-i18n="demo.sectionSubtitle">We don't reinvent the wheel. We find the best tools, combine them smartly, and build only what you truly need.</p>
+
+            <!-- Client Problem Input -->
+            <div class="problem-input">
+                <div class="problem-header">
+                    <span class="problem-icon">💼</span>
+                    <h3 data-i18n="demo.challengeTitle">Your SMB Challenge:</h3>
+                    <div class="scenario-nav">
+                        <button class="btn-nav" type="button" onclick="prevScenario()" title="Previous scenario">←</button>
+                        <div class="scenario-indicators" id="scenario-indicators">
+                            <span class="indicator active" onclick="selectScenario(0)"></span>
+                            <span class="indicator" onclick="selectScenario(1)"></span>
+                            <span class="indicator" onclick="selectScenario(2)"></span>
+                            <span class="indicator" onclick="selectScenario(3)"></span>
+                            <span class="indicator" onclick="selectScenario(4)"></span>
+                        </div>
+                        <button class="btn-nav" type="button" onclick="nextScenario()" title="Next scenario">→</button>
+                    </div>
+                </div>
+                <div class="problem-display" id="problem-display">
+                    <p id="problem-text">Browse different business challenges using the arrows or dots above</p>
+                    <p class="problem-hint" id="problem-hint">💡 Scenario 1 of 5 - Restaurant ordering system</p>
+                    <div class="problem-action">
+                        <button class="btn-demo" type="button" onclick="startDemo()" data-i18n="demo.demoButton">🔥 See Us In Action</button>
+                        <button class="btn-custom-challenge" type="button" onclick="openChallengeForm()" data-i18n="demo.customChallengeButton">💬 Tell us about your own</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Analysis Section -->
+            <div class="analysis-section" id="analysis-section">
+                <div class="analysis-card" id="analysis-card">
+                    <div class="analysis-header">
+                        <div class="analysis-icon">🔍</div>
+                        <div class="analysis-title-wrapper">
+                            <h3 class="analysis-name" data-i18n="demo.analysisTitle">Analysis Phase</h3>
+                            <span class="analysis-status" id="status-analysis">Ready</span>
+                        </div>
+                    </div>
+                    <div class="analysis-body">
+                        <div class="analysis-progress">
+                            <div class="progress-fill" id="progress-analysis"></div>
+                        </div>
+                        <!-- Radial Mind Map Canvas -->
+                        <canvas id="analysis-mindmap" class="analysis-mindmap"></canvas>
+                        <div class="analysis-output" id="output-analysis">
+                            <p class="analysis-placeholder" data-i18n="demo.analysisPlaceholder">We always start by understanding your challenge first...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Service Agents -->
+            <div class="services-grid">
+                <!-- Development Service -->
+                <div class="service-card" id="service-dev">
+                    <div class="service-icon">💻</div>
+                    <h3 class="service-name" data-i18n="demo.serviceDevTitle">Smart Solutions</h3>
+                    <p class="service-tagline" data-i18n="demo.serviceDevTagline">Best existing tools + custom development only where needed</p>
+                    <div class="service-status" id="status-dev">Ready</div>
+                    <div class="service-progress">
+                        <div class="progress-fill" id="progress-dev"></div>
+                    </div>
+                    <div class="service-output" id="output-dev"></div>
+                </div>
+
+                <!-- AI Service -->
+                <div class="service-card" id="service-ai">
+                    <div class="service-icon">🤖</div>
+                    <h3 class="service-name" data-i18n="demo.serviceAiTitle">Smart Automation</h3>
+                    <p class="service-tagline" data-i18n="demo.serviceAiTagline">Proven AI tech, trained specifically for your business</p>
+                    <div class="service-status" id="status-ai">Ready</div>
+                    <div class="service-progress">
+                        <div class="progress-fill" id="progress-ai"></div>
+                    </div>
+                    <div class="service-output" id="output-ai"></div>
+                </div>
+
+                <!-- Cloud Service -->
+                <div class="service-card" id="service-cloud">
+                    <div class="service-icon">☁️</div>
+                    <h3 class="service-name" data-i18n="demo.serviceCloudTitle">Rock-Solid Infrastructure</h3>
+                    <p class="service-tagline" data-i18n="demo.serviceCloudTagline">Enterprise-grade platforms configured for SMB budgets</p>
+                    <div class="service-status" id="status-cloud">Ready</div>
+                    <div class="service-progress">
+                        <div class="progress-fill" id="progress-cloud"></div>
+                    </div>
+                    <div class="service-output" id="output-cloud"></div>
+                </div>
+            </div>
+
+            <!-- Process Visualization -->
+            <canvas id="processCanvas" class="process-canvas"></canvas>
+
+            <!-- Success Animation Overlay -->
+            <div class="success-overlay" id="success-overlay">
+                <div class="success-message" id="success-message" data-i18n="demo.successMessage">
+                    Success!
+                </div>
+            </div>
+        </section>
+
+        <!-- What We Do Section -->
+        <section class="about-section">
+            <h2 class="section-title scroll-reveal-scale" data-i18n="benefits.sectionTitle">The bitroastery Difference</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon">🔍</div>
+                    <h4 data-i18n="benefits.smartTitle">Smart, Not Complex</h4>
+                    <p data-i18n="benefits.smartText">We don't reinvent the wheel. We find what already works, test it for your needs, and only build custom when it truly adds value.</p>
+                </div>
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon">🎯</div>
+                    <h4 data-i18n="benefits.smbTitle">SMB-Focused</h4>
+                    <p data-i18n="benefits.smbText">We speak your language. No corporate jargon, no over-engineering. Just solutions that fit your business and budget.</p>
+                </div>
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon">⚡</div>
+                    <h4 data-i18n="benefits.fastTitle">Fast Results</h4>
+                    <p data-i18n="benefits.fastText">Because we leverage existing tools smartly, you get results in weeks, not months. Your ROI starts quickly.</p>
+                </div>
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon">🧩</div>
+                    <h4 data-i18n="benefits.toolsTitle">Best Tools, Perfectly Combined</h4>
+                    <p data-i18n="benefits.toolsText">We know what's out there. We choose the best fit, connect everything seamlessly, and customize only where it matters.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Enterprise Expertise Section -->
+        <section class="expertise-section">
+            <h2 class="section-title scroll-reveal-scale" data-i18n="expertise.sectionTitle">Built on Enterprise-Grade Foundations</h2>
+            <p class="section-subtitle scroll-reveal" data-i18n="expertise.sectionSubtitle">SMB-friendly pricing, enterprise-level quality and security</p>
+            <div class="benefits-grid">
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon">🏗️</div>
+                    <h4 data-i18n="expertise.solidTitle">Built on Solid Ground</h4>
+                    <p data-i18n="expertise.solidText">Real enterprise IT knowledge from years in the field. We build on proven foundations, not trendy experiments. Your business deserves solutions that last.</p>
+                </div>
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon">🔒</div>
+                    <h4 data-i18n="expertise.gdprTitle">GDPR & Security First</h4>
+                    <p data-i18n="expertise.gdprText">European data protection standards built in from day one. Your customers' data stays safe, your business stays compliant. No shortcuts, no surprises.</p>
+                </div>
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon">🛡️</div>
+                    <h4 data-i18n="expertise.securityTitle">Security You Can Trust</h4>
+                    <p data-i18n="expertise.securityText">We don't just add security as an afterthought. Every solution is designed with multiple layers of protection. Sleep well knowing your business is safe.</p>
+                </div>
+                <div class="benefit-card scroll-reveal">
+                    <div class="benefit-icon">🌱</div>
+                    <h4 data-i18n="expertise.sustainableTitle">Sustainable & Efficient</h4>
+                    <p data-i18n="expertise.sustainableText">Smart technology that saves energy and resources. We optimize for performance and planet. Good for your bottom line, better for the future.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="contact-content">
+                <h2 class="section-title scroll-reveal-scale" data-i18n="contact.sectionTitle">Ready to Roast Your Next Project?</h2>
+                <p class="contact-subtitle scroll-reveal" data-i18n="contact.sectionSubtitle">Let's brew something extraordinary together</p>
+                <div class="contact-options">
+                    <div class="contact-card scroll-reveal">
+                        <div class="contact-icon">📧</div>
+                        <h4 data-i18n="contact.emailTitle">Email Us</h4>
+                        <a href="mailto:hello@bitroastery.com" class="contact-link" data-i18n="contact.emailLink">hello@bitroastery.com</a>
+                    </div>
+                    <div class="contact-card scroll-reveal">
+                        <div class="contact-icon">📅</div>
+                        <h4 data-i18n="contact.callTitle">Book a Call</h4>
+                        <a href="#" class="contact-link" data-i18n="contact.callLink">Schedule 30-min consultation</a>
+                    </div>
+                    <div class="contact-card scroll-reveal">
+                        <div class="contact-icon">💬</div>
+                        <h4 data-i18n="contact.chatTitle">Chat With Us</h4>
+                        <a href="#" class="contact-link" data-i18n="contact.chatLink">Start a conversation</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p data-i18n="footer.copyright">&copy; 2025 bitroastery. Brewing digital excellence, one project at a time.</p>
+            <div class="footer-links">
+                <a href="#" data-i18n="footer.privacy">Privacy</a>
+                <a href="#" data-i18n="footer.imprint">Imprint</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Challenge Form Modal -->
+    <div class="modal-overlay" id="challenge-modal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeChallengeForm()" aria-label="Close form">×</button>
+            <h2 class="modal-title" data-i18n="form.title">Tell us about your challenge</h2>
+            <p class="modal-subtitle" data-i18n="form.subtitle">We'll analyze your needs and get back to you with tailored solutions</p>
+
+            <form id="challenge-form" onsubmit="submitChallenge(event)">
+                <div class="form-group">
+                    <label for="challenge-name" data-i18n="form.nameLabel">Your Name *</label>
+                    <input type="text" id="challenge-name" name="name" required placeholder="">
+                </div>
+
+                <div class="form-group">
+                    <label for="challenge-email" data-i18n="form.emailLabel">Your Email *</label>
+                    <input type="email" id="challenge-email" name="email" required placeholder="">
+                </div>
+
+                <div class="form-group">
+                    <label for="challenge-company" data-i18n="form.companyLabel">Company Name</label>
+                    <input type="text" id="challenge-company" name="company" placeholder="">
+                </div>
+
+                <div class="form-group">
+                    <label for="challenge-description" data-i18n="form.challengeLabel">Describe Your Challenge *</label>
+                    <textarea id="challenge-description" name="challenge" required rows="6" placeholder=""></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" onclick="closeChallengeForm()" data-i18n="form.cancelButton">Cancel</button>
+                    <button type="submit" class="btn-primary" data-i18n="form.submitButton">Send Challenge</button>
+                </div>
+            </form>
+
+            <div class="form-success" id="form-success">
+                <div class="success-icon">✓</div>
+                <h3 data-i18n="form.successTitle">Thank you!</h3>
+                <p data-i18n="form.successMessage">We've received your challenge and will get back to you within 24 hours.</p>
+                <button class="btn-primary" onclick="closeChallengeForm()" data-i18n="form.closeButton">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="bitroastery.js"></script>
+</body>
+</html>
